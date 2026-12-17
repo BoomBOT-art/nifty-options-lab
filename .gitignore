@@ -1,0 +1,5 @@
+pricer
+test_pricing
+*.exe
+data/
+.env
